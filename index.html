@@ -224,6 +224,19 @@ a:focus-visible, button:focus-visible, input:focus-visible{
 .jar3d.mini .jar3d-idle{animation-duration:14s;}
 .jar3d.mini .jar3d-label,.jar3d.mini .jar3d-sprig{display:none;}
 
+/* ---------- signature 3D jar: real product photo, floating glass-framed card ---------- */
+.jar3d-photo-frame{
+  position:absolute;inset:0;border-radius:26px;overflow:hidden;
+  transform:translateZ(46px);
+  border:7px solid var(--surface);
+  box-shadow:0 34px 54px -22px rgba(33,29,23,0.55), 0 10px 20px -12px rgba(33,29,23,0.35), inset 0 1px 0 rgba(255,255,255,0.7);
+}
+.jar3d-photo-frame img{width:100%;height:100%;object-fit:cover;object-position:50% 46%;display:block;}
+.jar3d-photo-sheen{
+  position:absolute;inset:0;pointer-events:none;mix-blend-mode:screen;
+  background:linear-gradient(115deg, rgba(255,255,255,0.4) 0%, rgba(255,255,255,0) 26%, rgba(255,255,255,0) 72%, rgba(255,255,255,0.22) 100%);
+}
+
 /* ---------- custom cursor ---------- */
 .glow-cursor{
   position:fixed;top:0;left:0;width:26px;height:26px;border-radius:50%;
@@ -439,8 +452,6 @@ header.site-nav.scrolled{
 .product-overlay{
   position:absolute;inset:0;background:linear-gradient(180deg,rgba(38,32,15,0) 22%,rgba(30,24,12,0.5) 62%,rgba(20,16,9,0.2) 100%);
 }
-.product-jar-mark{position:absolute;top:20px;right:22px;width:60px;height:70px;z-index:3;opacity:0.95;filter:drop-shadow(0 10px 16px rgba(0,0,0,0.4));pointer-events:none;transition:transform .5s var(--ease-soft);}
-.product-card:hover .product-jar-mark{transform:rotate(-4deg) translateY(-4px);}
 .product-body{
   position:relative;margin-top:auto;padding:26px;z-index:2;color:var(--ink);
   background:var(--glass-white-strong);-webkit-backdrop-filter:blur(22px) saturate(160%);backdrop-filter:blur(22px) saturate(160%);
@@ -485,7 +496,6 @@ header.site-nav.scrolled{
   .product-card{height:auto;}
   .product-card img{position:relative;height:280px;}
   .product-overlay{display:none;}
-  .product-jar-mark{display:none;}
   .product-body{background:var(--cream-base);-webkit-backdrop-filter:none;backdrop-filter:none;}
 }
 
@@ -943,14 +953,9 @@ footer{background:var(--deep-forest);color:rgba(251,246,238,0.75);padding:70px 0
               <div class="jar3d-idle">
                 <div class="jar3d-tilt" data-jar-tilt>
                   <div class="jar3d-shadow"></div>
-                  <div class="jar3d-lid-top"></div>
-                  <div class="jar3d-lid-wall"></div>
-                  <div class="jar3d-neck"></div>
-                  <div class="jar3d-sprig">🌿</div>
-                  <div class="jar3d-body">
-                    <div class="jar3d-glass-shine s1"></div>
-                    <div class="jar3d-glass-shine s2"></div>
-                    <div class="jar3d-label"><b>Glow</b><span>Organic Hair Mask</span></div>
+                  <div class="jar3d-photo-frame">
+                    <img src="assets/jar.PNG" alt="Glow Organic Hair Oil jar">
+                    <div class="jar3d-photo-sheen"></div>
                   </div>
                 </div>
               </div>
@@ -1379,7 +1384,6 @@ var PRODUCTS = window.PRODUCTS;
 function productById(id){ return PRODUCTS.find(function(p){ return p.id === id; }); }
 function fmtPrice(n){ return "₹" + n.toLocaleString("en-IN"); }
 
-var JAR_TONES = ["amber","rose","cream"];
 var shopGrid = document.getElementById("shopGrid");
 PRODUCTS.forEach(function(p, i){
   var card = document.createElement("article");
@@ -1389,9 +1393,6 @@ PRODUCTS.forEach(function(p, i){
     '<span class="product-tag">'+esc(p.tag)+'</span>'+
     '<img loading="lazy" alt="'+esc(p.title)+'" src="'+img+'">'+
     '<div class="product-overlay"></div>'+
-    '<div class="product-jar-mark jar3d mini '+JAR_TONES[i % JAR_TONES.length]+'" aria-hidden="true">'+
-      '<div class="jar3d-idle"><div class="jar3d-tilt"><div class="jar3d-shadow"></div><div class="jar3d-lid-top"></div><div class="jar3d-lid-wall"></div><div class="jar3d-neck"></div><div class="jar3d-body"><div class="jar3d-glass-shine s1"></div><div class="jar3d-glass-shine s2"></div></div></div></div>'+
-    '</div>'+
     '<div class="product-body">'+
       '<span class="product-index">0'+(i+1)+' / Signature Mask</span>'+
       '<h3>'+esc(p.title)+'</h3>'+
