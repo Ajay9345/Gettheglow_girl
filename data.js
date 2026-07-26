@@ -367,7 +367,7 @@ window.CONTENT = {
     emptyEmoji: "🌿",
     emptyText: "Your bag is empty — add a ritual to get started.",
     subtotalLabel: "Subtotal",
-    checkoutLabel: "Checkout on WhatsApp →",
+    checkoutLabel: "Checkout →",
     note: "You'll confirm your order and payment details with us on WhatsApp."
   },
   hero: {
