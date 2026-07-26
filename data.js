@@ -12,7 +12,7 @@
 
 /* ---------------------------------------------------------- */
 /* WhatsApp number cart checkouts are sent to (country code, no + or spaces) */
-window.WHATSAPP_NUMBER = "919500611510"; // +91 9500611510
+window.WHATSAPP_NUMBER = "9952191932"; // +91 9500611510
 
 /* ---------------------------------------------------------- */
 /* Brand/profile info — hero portrait+stats, nav & footer Instagram
@@ -33,24 +33,47 @@ window.PROFILE = {
 };
 
 /* ---------------------------------------------------------- */
+/* Shop categories — id must stay unique and match a "category" value
+   used below in PRODUCTS. Order here controls display order on the site. */
+window.PRODUCT_CATEGORIES = [
+  { id: "herbal", label: "Herbal Mask" },
+  { id: "fruit", label: "Fruit Based Mask" },
+  { id: "vegetable", label: "Vegetable Based Mask" },
+  { id: "nuts", label: "Nuts & Nutritional Mask" },
+  { id: "protein", label: "Protein Mask" }
+];
+
+/* ---------------------------------------------------------- */
 /* Shop products — id must stay unique (used as the cart key).
+   "category" must match one of PRODUCT_CATEGORIES above.
    "image" is optional — falls back to PROFILE.profilePicture if omitted. */
 window.PRODUCTS = [
-  {
-    id: "protein-mask",
-    title: "Protein Hair Mask",
-    tag: "Strength & Growth",
-    price: 399,
-    image: "assets/feed/04.jpg",
-    body: "Our most-requested mask for hair that feels weak or thinning — built to rebuild the strand from root to tip, one honest application at a time."
-  },
   {
     id: "pink-pickle-mask",
     title: "Pink Pickle Hair Mask",
     tag: "Scalp Reset",
     price: 349,
     image: "assets/feed/01.jpg",
-    body: "A scalp-first ritual for flakiness and buildup. Community favourite for calming an irritated scalp and restoring that healthy, happy shine."
+    category: "herbal",
+    body: "A scalp-first ritual built on hibiscus, amla, bhringraj, onion seed and rosemary. Community favourite for calming an irritated scalp and restoring that healthy, happy shine."
+  },
+  {
+    id: "kiwi-apricot-mask",
+    title: "Kiwi Apricot Hair Mask",
+    tag: "Brightening & Repair",
+    price: 379,
+    image: "assets/feed/03.jpg",
+    category: "fruit",
+    body: "A fruit-forward blend of amla, kiwi, avocado and apricot — vitamin-rich and antioxidant-packed to brighten dull strands and repair damage from the inside out."
+  },
+  {
+    id: "beetroot-carrot-mask",
+    title: "Beetroot Carrot Hair Mask",
+    tag: "Volume & Vitality",
+    price: 359,
+    image: "assets/feed/09.jpg",
+    category: "vegetable",
+    body: "Carrot, beetroot, sweet potato and spinach come together in this vegetable-rich mask — packed with beta-carotene and iron to add volume and revive tired, thinning strands."
   },
   {
     id: "coco-milk-mask",
@@ -58,6 +81,7 @@ window.PRODUCTS = [
     tag: "Deep Nourish",
     price: 429,
     image: "assets/feed/04.jpg",
+    category: "nuts",
     body: "Rich, coconut-milk-forward and deeply hydrating — the mask our glow girls reach for when hair needs a moisture reset, not just a rinse."
   },
   {
@@ -66,7 +90,17 @@ window.PRODUCTS = [
     tag: "Strength & Shine",
     price: 399,
     image: "assets/feed/04.jpg",
+    category: "nuts",
     body: "A lightweight, non-greasy oil that strengthens and nourishes hair from root to tip. A community favourite for daily shine and scalp health."
+  },
+  {
+    id: "protein-mask",
+    title: "Protein Hair Mask",
+    tag: "Strength & Growth",
+    price: 399,
+    image: "assets/feed/04.jpg",
+    category: "protein",
+    body: "Built on egg white, green peas, milk, goat milk and white chickpea — our most-requested mask for hair that feels weak or thinning, rebuilding the strand from root to tip."
   }
 ];
 
@@ -410,8 +444,8 @@ window.CONTENT = {
   },
   shop: {
     eyebrow: "The Shop",
-    headingHtml: "Three signature masks,<br>one honest promise.",
-    body: "Each mask is mixed to order — the ones our community reaches for again and again, straight from the DMs and comments. Add what you need, then checkout on WhatsApp.",
+    headingHtml: "Five categories,<br>one honest promise.",
+    body: "Herbal, fruit, vegetable, nut and protein blends — each mask is mixed to order and matched to what your hair actually needs. Add what you need, then checkout on WhatsApp.",
     addLabel: "Add to bag",
     addedLabel: "Added ✓"
   },
