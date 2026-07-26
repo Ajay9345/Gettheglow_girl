@@ -442,6 +442,25 @@ window.CONTENT = {
     ],
     sign: "— Glow"
   },
+  difference: {
+    eyebrow: "Why Glow Is Different",
+    headingHtml: "Not just another<br>hair mask brand.",
+    body: "Most organic hair care brands stop at herbs and oils blended into a jar. We go two steps further.",
+    items: [
+      {
+        em: "💪",
+        badge: "Industry First",
+        title: "A dedicated Protein Hair Mask",
+        body: "While most brands only offer herbal blends, we formulate a true protein mask — egg white, green peas, milk, goat milk and white chickpea — built to rebuild weak, thinning strands from within, not just coat them."
+      },
+      {
+        em: "📅",
+        badge: "Only From Glow",
+        title: "Your personalised weekly calendar",
+        body: "Every order comes with a custom weekly ritual calendar — mapped to your hair and scalp type, telling you exactly which mask, which day, and how often. No guesswork, just a routine built around you."
+      }
+    ]
+  },
   shop: {
     eyebrow: "The Shop",
     headingHtml: "Five categories,<br>one honest promise.",
