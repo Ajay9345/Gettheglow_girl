@@ -39,12 +39,14 @@ export default function ProductCard({
       index={indexInCategory - 1}
     >
       <span className="product-tag">{product.tag}</span>
-      <Image
-        src={product.image || PROFILE.profilePicture}
-        alt={product.title}
-        fill
-        sizes="(max-width: 980px) 100vw, 380px"
-      />
+      <div className="product-media">
+        <Image
+          src={product.image || PROFILE.profilePicture}
+          alt={product.title}
+          fill
+          sizes="(max-width: 980px) 100vw, 380px"
+        />
+      </div>
       <div className="product-overlay" />
       <div className="product-body">
         <span className="product-index">

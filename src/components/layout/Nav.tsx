@@ -18,6 +18,22 @@ export default function Nav() {
     return () => window.removeEventListener("scroll", onScroll);
   }, []);
 
+  useEffect(() => {
+    document.body.style.overflow = mobileOpen ? "hidden" : "";
+    return () => {
+      document.body.style.overflow = "";
+    };
+  }, [mobileOpen]);
+
+  useEffect(() => {
+    if (!mobileOpen) return;
+    function onKeyDown(e: KeyboardEvent) {
+      if (e.key === "Escape") setMobileOpen(false);
+    }
+    document.addEventListener("keydown", onKeyDown);
+    return () => document.removeEventListener("keydown", onKeyDown);
+  }, [mobileOpen]);
+
   return (
     <header className={scrolled ? "site-nav scrolled" : "site-nav"} id="siteNav">
       <div className="wrap nav-inner">
@@ -26,8 +42,8 @@ export default function Nav() {
           <span className="dot"></span>Girl
         </a>
         <button
-          className="nav-toggle"
-          aria-label="Open menu"
+          className={mobileOpen ? "nav-toggle open" : "nav-toggle"}
+          aria-label={mobileOpen ? "Close menu" : "Open menu"}
           aria-expanded={mobileOpen}
           onClick={() => setMobileOpen((v) => !v)}
         >
@@ -35,12 +51,16 @@ export default function Nav() {
           <span></span>
           <span></span>
         </button>
+        <div className={mobileOpen ? "nav-overlay open" : "nav-overlay"} onClick={() => setMobileOpen(false)} />
         <nav className={mobileOpen ? "nav-links open" : "nav-links"}>
           {CONTENT.nav.links.map((link) => (
             <a key={link.href} href={link.href} onClick={() => setMobileOpen(false)}>
               {link.label}
             </a>
           ))}
+          <a className="nav-links-cta" href={PROFILE.profileUrl} target="_blank" rel="noopener">
+            {CONTENT.nav.ctaLabel}
+          </a>
         </nav>
         <div className="nav-right">
           <button
