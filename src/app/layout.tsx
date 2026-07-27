@@ -8,6 +8,7 @@ import CustomCursor from "@/components/layout/CustomCursor";
 import Nav from "@/components/layout/Nav";
 import CartDrawer from "@/components/layout/CartDrawer";
 import Footer from "@/components/layout/Footer";
+import WhatsAppFab from "@/components/layout/WhatsAppFab";
 import "./globals.css";
 
 const title = "Get The Glow Girl — Handmade Organic Hair Rituals from Coimbatore";
@@ -78,6 +79,7 @@ export default function RootLayout({
           <CartDrawer />
           <main id="main">{children}</main>
           <Footer />
+          <WhatsAppFab />
         </CartProvider>
       </body>
     </html>
