@@ -84,6 +84,7 @@ export interface HeroStat {
 
 export interface DifferenceItem {
   em: string;
+  image?: string;
   badge: string;
   title: string;
   body: string;
@@ -105,6 +106,7 @@ export interface SiteContent {
     headingHtml: string;
     lede: string;
     badges: string[];
+    highlights: { em: string; image?: string; kicker: string; label: string }[];
     primaryCtaLabel: string;
     secondaryCtaLabel: string;
     stats: HeroStat[];

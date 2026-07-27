@@ -28,6 +28,10 @@ export const CONTENT: SiteContent = {
     headingHtml: "Healthy scalp,<br>luscious locks,<br><em>happy&nbsp;glow.</em>",
     lede: "Small-batch, vegan, organic hair masks — mixed by hand, customised to your hair and scalp, and shared one honest Instagram post at a time.",
     badges: ["🌿 Vegan", "🍃 Organic", "✋ Handmade", "📍 Coimbatore"],
+    highlights: [
+      { em: "💪", image: "/assets/protein.jpeg", kicker: "Industry First", label: "Protein Hair Mask" },
+      { em: "📅", kicker: "Only From Glow", label: "Weekly Ritual Calendar" },
+    ],
     primaryCtaLabel: "Shop the rituals",
     secondaryCtaLabel: "Follow @{username}",
     stats: [
@@ -53,6 +57,7 @@ export const CONTENT: SiteContent = {
     items: [
       {
         em: "💪",
+        image: "/assets/protein.jpeg",
         badge: "Industry First",
         title: "A dedicated Protein Hair Mask",
         body: "While most brands only offer herbal blends, we formulate a true protein mask — egg white, green peas, milk, goat milk and white chickpea — built to rebuild weak, thinning strands from within, not just coat them.",

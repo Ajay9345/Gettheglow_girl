@@ -1,6 +1,7 @@
 "use client";
 
 import { useCallback, useState } from "react";
+import Image from "next/image";
 import { CONTENT } from "@/content/site-copy";
 import RevealOnScroll from "@/components/ui/RevealOnScroll";
 import DifferenceModal from "./DifferenceModal";
@@ -14,13 +15,13 @@ const PROTEIN_SOURCES = [
 ];
 
 const WEEK_PREVIEW = [
-  { day: "Mon", emoji: "🌿", cat: "Herbal", color: "#3B4732" },
-  { day: "Tue", emoji: "–", cat: "Rest", color: "rgba(255,255,255,0.22)" },
-  { day: "Wed", emoji: "🍊", cat: "Fruit", color: "#C1652F" },
-  { day: "Thu", emoji: "🥦", cat: "Vegetable", color: "#6E7F3C" },
-  { day: "Fri", emoji: "💪", cat: "Protein", color: "#82683B" },
-  { day: "Sat", emoji: "🌰", cat: "Nut", color: "#8B5E34" },
-  { day: "Sun", emoji: "–", cat: "Rest", color: "rgba(255,255,255,0.22)" },
+  { day: "Mon", emoji: "🌿", cat: "Herbal", active: true },
+  { day: "Tue", cat: "Rest", active: false },
+  { day: "Wed", emoji: "🍊", cat: "Fruit", active: true },
+  { day: "Thu", emoji: "🥦", cat: "Vegetable", active: true },
+  { day: "Fri", emoji: "💪", cat: "Protein", active: true },
+  { day: "Sat", emoji: "🌰", cat: "Nut", active: true },
+  { day: "Sun", cat: "Rest", active: false },
 ];
 
 export default function Difference() {
@@ -36,8 +37,12 @@ export default function Difference() {
 
   return (
     <section className="difference" id="difference">
-      <div className="diff-blob db1" aria-hidden="true" />
-      <div className="diff-blob db2" aria-hidden="true" />
+      <span className="leaf-decor l1" aria-hidden="true">
+        💪
+      </span>
+      <span className="leaf-decor l2" aria-hidden="true">
+        📅
+      </span>
       <div className="wrap">
         <RevealOnScroll className="section-head diff-head">
           <span className="eyebrow">{CONTENT.difference.eyebrow}</span>
@@ -49,25 +54,20 @@ export default function Difference() {
           <RevealOnScroll as="article" className="diff-feature">
             <div className="diff-feature-text">
               <span className="diff-feature-index">01</span>
-              <div className="diff-feature-top">
-                <span className="diff-icon" aria-hidden="true">
-                  {items[0].em}
-                </span>
-                <span className="diff-badge">{items[0].badge}</span>
-              </div>
+              <span className="diff-feature-kicker">{items[0].badge}</span>
               <h3>{items[0].title}</h3>
               <p>{items[0].body}</p>
               <button className="diff-feature-cta" onClick={() => setOpenIndex(0)}>
+                See the full ingredient breakdown
                 <span className="diff-feature-cta-arrow" aria-hidden="true">
                   →
                 </span>
-                See the full ingredient breakdown
               </button>
             </div>
             <div className="diff-feature-visual">
               <div className="protein-panel">
                 <span className="protein-panel-core" aria-hidden="true">
-                  💪
+                  {items[0].image ? <Image src={items[0].image} alt="" fill sizes="88px" /> : items[0].em}
                 </span>
                 <div className="protein-chips">
                   {PROTEIN_SOURCES.map((ing) => (
@@ -83,19 +83,14 @@ export default function Difference() {
           <RevealOnScroll as="article" className="diff-feature reverse" index={1}>
             <div className="diff-feature-text">
               <span className="diff-feature-index">02</span>
-              <div className="diff-feature-top">
-                <span className="diff-icon" aria-hidden="true">
-                  {items[1].em}
-                </span>
-                <span className="diff-badge">{items[1].badge}</span>
-              </div>
+              <span className="diff-feature-kicker">{items[1].badge}</span>
               <h3>{items[1].title}</h3>
               <p>{items[1].body}</p>
               <button className="diff-feature-cta" onClick={() => setOpenIndex(1)}>
+                See how your week is mapped
                 <span className="diff-feature-cta-arrow" aria-hidden="true">
                   →
                 </span>
-                See how your week is mapped
               </button>
             </div>
             <div className="diff-feature-visual">
@@ -105,8 +100,8 @@ export default function Difference() {
                   {WEEK_PREVIEW.map((d) => (
                     <div className="calendar-day" key={d.day}>
                       <span className="calendar-day-label">{d.day}</span>
-                      <span className="calendar-day-dot" style={{ background: d.color }} aria-hidden="true">
-                        {d.emoji}
+                      <span className={d.active ? "calendar-day-dot active" : "calendar-day-dot rest"} aria-hidden="true">
+                        {d.active ? d.emoji : "–"}
                       </span>
                       <span className="calendar-day-cat">{d.cat}</span>
                     </div>

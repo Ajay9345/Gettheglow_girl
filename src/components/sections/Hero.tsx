@@ -110,6 +110,22 @@ export default function Hero() {
               </span>
             ))}
           </div>
+          <div className="hero-usp-row">
+            {CONTENT.hero.highlights.map((h) => (
+              <a className="hero-usp-chip" href="#difference" key={h.label}>
+                <span className="hero-usp-icon" aria-hidden="true">
+                  {h.image ? <Image src={h.image} alt="" fill sizes="32px" /> : h.em}
+                </span>
+                <span className="hero-usp-text">
+                  <b>{h.kicker}</b>
+                  <span>{h.label}</span>
+                </span>
+                <span className="hero-usp-arrow" aria-hidden="true">
+                  →
+                </span>
+              </a>
+            ))}
+          </div>
           <div className="hero-actions">
             <a href="#shop" className="btn btn-primary">
               {CONTENT.hero.primaryCtaLabel}

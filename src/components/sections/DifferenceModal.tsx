@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect } from "react";
+import Image from "next/image";
 import type { DifferenceItem } from "@/content/types";
 
 export default function DifferenceModal({
@@ -54,10 +55,10 @@ export default function DifferenceModal({
         {item && (
           <>
             <div className="diff-modal-top">
-              <span className="diff-icon" aria-hidden="true">
-                {item.em}
+              <span className="diff-modal-emoji" aria-hidden="true">
+                {item.image ? <Image src={item.image} alt="" fill sizes="36px" /> : item.em}
               </span>
-              <span className="diff-badge">{item.badge}</span>
+              <span className="diff-modal-kicker">{item.badge}</span>
             </div>
             <h3>{item.title}</h3>
             {item.detail.map((p, i) => (
