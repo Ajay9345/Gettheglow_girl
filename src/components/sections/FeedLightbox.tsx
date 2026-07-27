@@ -68,7 +68,7 @@ export default function FeedLightbox({
               <path d="M15 6l-6 6 6 6" />
             </svg>
           </button>
-          {post && <Image src={post.imageUrl} alt="" fill sizes="60vw" />}
+          {post && <Image src={post.imageUrl} alt={post.caption} fill sizes="60vw" />}
           <button className="feed-lightbox-nav feed-lightbox-next" aria-label="Next photo" onClick={() => onStep(1)}>
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
               <path d="M9 6l6 6-6 6" />

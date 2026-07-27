@@ -109,7 +109,7 @@ export const CONTENT: SiteContent = {
   },
   ingredients: {
     eyebrow: "What's Inside",
-    headingHtml: "Nine ingredients.<br>Zero shortcuts.",
+    headingHtml: "Ten ingredients.<br>Zero shortcuts.",
     body: "No fillers, no fragrance oils standing in for the real thing. Just what's named on the jar — and what actually does the work.",
     leafEmojis: ["🌿", "🍃"],
   },
@@ -128,15 +128,6 @@ export const CONTENT: SiteContent = {
     body: "Every post below is real and links straight through — tips, transformations and the occasional bad hair day.",
     ctaLabel: "See the full profile →",
   },
-  ctaBand: {
-    eyebrow: "Join the Ritual",
-    headingHtml: "Be first to know<br>when a new batch drops.",
-    body: "Small batches sell out fast — we make what we can mix by hand, not more. Leave your email and we'll let you know before it's gone.",
-    emailPlaceholder: "you@email.com",
-    submitLabel: "Notify me",
-    note: "No spam — just glow drops and restock news. Unsubscribe anytime.",
-    successText: "You're on the list 🌿 — see you at the next drop.",
-  },
   footer: {
     bio: "Handmade organic hair masks from Coimbatore. Vegan, cruelty-free, and mixed one jar at a time.",
     exploreHeading: "Explore",
@@ -149,8 +140,7 @@ export const CONTENT: SiteContent = {
     connectHeading: "Connect",
     instagramLabel: "Instagram",
     latestPostsLabel: "Latest posts",
-    waitlistLabel: "Join the waitlist",
     copyrightSuffix: "Get The Glow Girl. Handmade in Coimbatore.",
-    tagline: "Built with real love (and real Instagram data) 🌿",
+    tagline: "Built with ❤️",
   },
 };

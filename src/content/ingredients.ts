@@ -23,5 +23,5 @@ export const INGREDIENTS: Ingredient[] = [
   { em: "🥗", name: "Aloe Vera", tag: "Hydrates and soothes on contact." },
   { em: "🥥", name: "Coconut Milk", tag: "Deeply moisturises for lasting softness." },
   { em: "🧅", name: "Onion Extract", tag: "A community favourite for scalp circulation." },
-  { em: "🧅", name: "Coffee beans", tag: "Strengthens roots and supports natural growth" },
+  { em: "☕", name: "Coffee Beans", tag: "Boosts circulation and stimulates healthier, faster-growing hair." },
 ];

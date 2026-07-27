@@ -527,6 +527,6 @@ window.CONTENT = {
     latestPostsLabel: "Latest posts",
     waitlistLabel: "Join the waitlist",
     copyrightSuffix: "Get The Glow Girl. Handmade in Coimbatore.",
-    tagline: "Built with real love (and real Instagram data) 🌿"
+    tagline: "Built with real love🌿"
   }
 };

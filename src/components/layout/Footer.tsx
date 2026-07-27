@@ -1,6 +1,5 @@
 import { CONTENT } from "@/content/site-copy";
 import { PROFILE } from "@/content/profile";
-import FooterWaitlistLink from "./FooterWaitlistLink";
 
 export default function Footer() {
   const year = new Date().getFullYear();
@@ -53,7 +52,6 @@ export default function Footer() {
               {CONTENT.footer.instagramLabel}
             </a>
             <a href="#feed">{CONTENT.footer.latestPostsLabel}</a>
-            <FooterWaitlistLink>{CONTENT.footer.waitlistLabel}</FooterWaitlistLink>
           </div>
         </div>
         <div className="footer-bottom">

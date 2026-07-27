@@ -1,7 +1,7 @@
 import type { Profile } from "./types";
 
 /* WhatsApp number cart checkouts are sent to (country code, no + or spaces) */
-export const WHATSAPP_NUMBER = "9952191932"; // +91 9500611510
+export const WHATSAPP_NUMBER = "9952191932"; // +91 99521 91932
 
 /* Brand/profile info — hero portrait+stats, nav & footer Instagram
    links, footer handle, and the two Story-section collage images. */

@@ -130,15 +130,6 @@ export interface SiteContent {
   reels: { eyebrow: string; headingHtml: string; body: string };
   reviews: { eyebrow: string; headingHtml: string };
   feed: { eyebrow: string; headingHtml: string; body: string; ctaLabel: string };
-  ctaBand: {
-    eyebrow: string;
-    headingHtml: string;
-    body: string;
-    emailPlaceholder: string;
-    submitLabel: string;
-    note: string;
-    successText: string;
-  };
   footer: {
     bio: string;
     exploreHeading: string;
@@ -146,7 +137,6 @@ export interface SiteContent {
     connectHeading: string;
     instagramLabel: string;
     latestPostsLabel: string;
-    waitlistLabel: string;
     copyrightSuffix: string;
     tagline: string;
   };

@@ -7,7 +7,6 @@ import Ingredients from "@/components/sections/Ingredients";
 import Reels from "@/components/sections/Reels";
 import Reviews from "@/components/sections/Reviews";
 import Feed from "@/components/sections/Feed";
-import CtaBand from "@/components/sections/CtaBand";
 
 export const metadata: Metadata = {
   alternates: { canonical: "/" },
@@ -24,7 +23,6 @@ export default function Home() {
       <Reels />
       <Reviews />
       <Feed />
-      <CtaBand />
     </>
   );
 }

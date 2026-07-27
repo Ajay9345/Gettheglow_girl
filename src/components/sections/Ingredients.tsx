@@ -1,7 +1,6 @@
 import { CONTENT } from "@/content/site-copy";
 import { INGREDIENTS } from "@/content/ingredients";
 import RevealOnScroll from "@/components/ui/RevealOnScroll";
-import TiltCard from "@/components/ui/TiltCard";
 
 export default function Ingredients() {
   return (
@@ -28,15 +27,20 @@ export default function Ingredients() {
           <h2 dangerouslySetInnerHTML={{ __html: CONTENT.ingredients.headingHtml }} />
           <p>{CONTENT.ingredients.body}</p>
         </RevealOnScroll>
-        <div className="ing-grid">
+        <div className="ing-index">
           {INGREDIENTS.map((ing, i) => (
-            <TiltCard className="ing-card" index={i} key={ing.name}>
-              <span className="em" aria-hidden="true">
+            <RevealOnScroll as="div" className="ing-row" index={i} key={ing.name}>
+              <span className="ing-row-num" aria-hidden="true">
+                {String(i + 1).padStart(2, "0")}
+              </span>
+              <span className="ing-row-icon" aria-hidden="true">
                 {ing.em}
               </span>
-              <h4>{ing.name}</h4>
-              <p>{ing.tag}</p>
-            </TiltCard>
+              <div className="ing-row-body">
+                <h4>{ing.name}</h4>
+                <p>{ing.tag}</p>
+              </div>
+            </RevealOnScroll>
           ))}
         </div>
       </div>
