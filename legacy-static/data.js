@@ -488,7 +488,7 @@ window.CONTENT = {
   },
   feed: {
     eyebrow: "The Full Feed",
-    headingHtml: "Come say hi on Instagram.",
+    headingHtml: "Gallery of the glow",
     body: "Every post below is real and links straight through — tips, transformations and the occasional bad hair day.",
     ctaLabel: "See the full profile →"
   },
