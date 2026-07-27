@@ -61,21 +61,41 @@ export const CONTENT: SiteContent = {
         badge: "Industry First",
         title: "A dedicated Protein Hair Mask",
         body: "While most brands only offer herbal blends, we formulate a true protein mask — egg white, green peas, milk, goat milk and white chickpea — built to rebuild weak, thinning strands from within, not just coat them.",
-        detail: [
-          "Herbs and oils sit on the strand — they shine, soften and calm the scalp, but they can't replace what's actually missing when hair feels weak, thin or over-processed: protein. Hair is roughly 90% keratin, and once that protein structure is damaged by heat, colour or just time, no amount of amla or hibiscus can rebuild it. It needs protein, put back directly.",
-          "That's why this is the one mask in the range formulated without a single herb — egg white for a keratin-like protein that binds into damaged cuticle, green peas and white chickpea for plant protein and amino acids that fill in weak points along the shaft, milk for lactic acid that gently smooths the surface, and goat milk for the fatty acids that keep it all from feeling stiff or brittle once it dries.",
-          "It's the mask we recommend for thinning, breakage-prone or chemically treated hair — usually once a week, alternated with the lighter herbal or fruit masks so the hair rebuilds strength without ever feeling weighed down or overloaded with protein.",
+        intro: "Herbs shine and soften the strand. They can't rebuild what protein loss has already broken.",
+        stat: { value: "90%", label: "of a hair strand is keratin — a protein" },
+        breakdown: [
+          { emoji: "🥚", name: "Egg White", role: "Keratin-like protein that binds into damaged cuticle" },
+          { emoji: "🟢", name: "Green Peas", role: "Plant protein that fills in weak points along the shaft" },
+          { emoji: "🥛", name: "Milk", role: "Lactic acid that gently smooths the surface" },
+          { emoji: "🐐", name: "Goat Milk", role: "Fatty acids that keep strands soft, not stiff" },
+          { emoji: "🫘", name: "White Chickpea", role: "Amino acids that reinforce weak strands" },
         ],
+        tags: ["Thinning hair", "Breakage-prone", "Chemically treated"],
+        note: "Usually once a week, alternated with the lighter herbal or fruit masks — so hair rebuilds strength without ever feeling overloaded.",
       },
       {
         em: "📅",
         badge: "Only From Glow",
         title: "Your personalised weekly calendar",
         body: "Every order comes with a custom weekly ritual calendar — mapped to your hair and scalp type, telling you exactly which mask, which day, and how often. No guesswork, just a routine built around you.",
-        detail: [
-          "Most hair care ends at \"here's a jar, figure it out.\" We think that's where most rituals actually fail — not because the mask is wrong, but because nobody tells you when to use it, how often, or what to alternate it with. So every order comes with a calendar, not just a jar.",
-          "When you order, we map your answers about your hair type, scalp condition and main concern (thinning, dryness, dandruff, growth) against our five categories — herbal, fruit, vegetable, nut and protein — and lay out which mask goes on which day of the week. Too much protein and hair turns brittle; too much moisture and it turns limp. The calendar exists to keep that balance without you having to think about it.",
-          "It's genuinely personal, not a generic printout — two people with the same concern but different scalp types can get different weeks. And as your hair changes, so does the routine: reorder and the next calendar adjusts to where your hair actually is, not where it started.",
+        intro: "Most hair care ends at \"here's a jar, figure it out.\" We build the routine, too.",
+        steps: [
+          {
+            title: "Tell us about your hair",
+            body: "Hair type, scalp condition, and your main concern — thinning, dryness, dandruff or growth.",
+          },
+          {
+            title: "We map it to 5 categories",
+            body: "Herbal, fruit, vegetable, nut and protein — balanced across the week so you never overload on one.",
+          },
+          {
+            title: "You get a day-by-day calendar",
+            body: "Exactly which mask, which day, how often. No guesswork, just a routine built around you.",
+          },
+          {
+            title: "It evolves with you",
+            body: "Reorder and the next calendar adjusts to where your hair actually is now, not where it started.",
+          },
         ],
       },
     ],

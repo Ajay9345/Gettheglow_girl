@@ -88,7 +88,18 @@ export interface DifferenceItem {
   badge: string;
   title: string;
   body: string;
-  detail: string[];
+  /** Modal deep-dive: short hook line under the title. */
+  intro: string;
+  /** Modal deep-dive: headline stat callout (protein mask only). */
+  stat?: { value: string; label: string };
+  /** Modal deep-dive: ingredient-by-ingredient breakdown (protein mask only). */
+  breakdown?: { emoji: string; name: string; role: string }[];
+  /** Modal deep-dive: numbered process steps (calendar only). */
+  steps?: { title: string; body: string }[];
+  /** Modal deep-dive: "best for" tag row (protein mask only). */
+  tags?: string[];
+  /** Modal deep-dive: closing usage note (protein mask only). */
+  note?: string;
 }
 
 export interface SiteContent {

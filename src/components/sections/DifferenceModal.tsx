@@ -61,9 +61,61 @@ export default function DifferenceModal({
               <span className="diff-modal-kicker">{item.badge}</span>
             </div>
             <h3>{item.title}</h3>
-            {item.detail.map((p, i) => (
-              <p key={i}>{p}</p>
-            ))}
+            <p className="diff-modal-intro">{item.intro}</p>
+
+            {item.stat && (
+              <div className="diff-modal-stat">
+                <b>{item.stat.value}</b>
+                <span>{item.stat.label}</span>
+              </div>
+            )}
+
+            {item.breakdown && (
+              <div className="diff-modal-breakdown">
+                {item.breakdown.map((ing) => (
+                  <div className="diff-modal-breakdown-item" key={ing.name}>
+                    <span className="diff-modal-breakdown-em" aria-hidden="true">
+                      {ing.emoji}
+                    </span>
+                    <div>
+                      <b>{ing.name}</b>
+                      <p>{ing.role}</p>
+                    </div>
+                  </div>
+                ))}
+              </div>
+            )}
+
+            {item.steps && (
+              <div className="diff-modal-steps">
+                {item.steps.map((s, i) => (
+                  <div className="diff-modal-step" key={s.title}>
+                    <span className="diff-modal-step-num" aria-hidden="true">
+                      {String(i + 1).padStart(2, "0")}
+                    </span>
+                    <div>
+                      <b>{s.title}</b>
+                      <p>{s.body}</p>
+                    </div>
+                  </div>
+                ))}
+              </div>
+            )}
+
+            {item.tags && (
+              <div className="diff-modal-tags">
+                <span className="diff-modal-tags-label">Best for</span>
+                <div className="diff-modal-tags-row">
+                  {item.tags.map((t) => (
+                    <span className="diff-modal-tag" key={t}>
+                      {t}
+                    </span>
+                  ))}
+                </div>
+              </div>
+            )}
+
+            {item.note && <p className="diff-modal-note">{item.note}</p>}
           </>
         )}
         {items.length > 1 && (
