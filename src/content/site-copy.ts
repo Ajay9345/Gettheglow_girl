@@ -32,8 +32,9 @@ export const CONTENT: SiteContent = {
       { em: "💪", image: "/assets/protein.jpeg", kicker: "Industry First", label: "Protein Hair Mask" },
       { em: "📅", kicker: "Only From Glow", label: "Weekly Ritual Calendar" },
     ],
-    primaryCtaLabel: "Shop the rituals",
+    primaryCtaLabel: "Shop",
     secondaryCtaLabel: "Follow @{username}",
+    emailCtaLabel: "Email us",
     stats: [
       { source: "followers", labelText: "Glow girls following" },
       { source: "posts", labelText: "Rituals shared" },
@@ -140,6 +141,7 @@ export const CONTENT: SiteContent = {
     connectHeading: "Connect",
     instagramLabel: "Instagram",
     latestPostsLabel: "Latest posts",
+    emailLabel: "Email",
     copyrightSuffix: "Get The Glow Girl. Handmade in Coimbatore.",
     tagline: "Built with ❤️",
   },

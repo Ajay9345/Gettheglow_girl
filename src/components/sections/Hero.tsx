@@ -134,6 +134,9 @@ export default function Hero() {
               {CONTENT.hero.secondaryCtaLabel.replace("{username}", PROFILE.username)}
             </a>
           </div>
+          <a href={`mailto:${PROFILE.email}`} className="hero-email">
+            {CONTENT.hero.emailCtaLabel}: {PROFILE.email}
+          </a>
         </RevealOnScroll>
         <RevealOnScroll className="hero-visual" ref={heroVisualRef}>
           <div className="orbit-stage" ref={orbitStageRef}>

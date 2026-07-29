@@ -3,6 +3,7 @@ export interface Profile {
   displayName: string;
   bio: string;
   profileUrl: string;
+  email: string;
   profilePicture: string;
   city: string;
   followers: number;
@@ -120,6 +121,7 @@ export interface SiteContent {
     highlights: { em: string; image?: string; kicker: string; label: string }[];
     primaryCtaLabel: string;
     secondaryCtaLabel: string;
+    emailCtaLabel: string;
     stats: HeroStat[];
     scrollCueText: string;
   };
@@ -137,6 +139,7 @@ export interface SiteContent {
     connectHeading: string;
     instagramLabel: string;
     latestPostsLabel: string;
+    emailLabel: string;
     copyrightSuffix: string;
     tagline: string;
   };

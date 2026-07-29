@@ -272,6 +272,7 @@ header.site-nav.scrolled{
   transition:transform .2s var(--ease-soft),background .3s;
 }
 .nav-cta:hover{background:var(--gold-foil);transform:translateY(-2px);}
+.nav-links-cta{display:none;}
 .nav-toggle{display:none;background:none;border:none;padding:8px;}
 .nav-toggle span{display:block;width:22px;height:2px;background:var(--ink);margin:5px 0;transition:transform .3s var(--ease-soft),opacity .2s;}
 .nav-overlay{display:none;}
@@ -351,6 +352,12 @@ header.site-nav.scrolled{
 .hero-usp-arrow{font-size:15px;color:var(--gold-foil-soft);transition:transform .25s;}
 .hero-usp-chip:hover .hero-usp-arrow{transform:translateX(3px);}
 .hero-actions{display:flex;gap:16px;margin-top:30px;flex-wrap:wrap;}
+.hero-email{
+  display:inline-block;margin-top:16px;font-size:13.5px;font-weight:600;
+  color:var(--ink-soft);text-decoration:underline;text-underline-offset:3px;text-decoration-color:var(--line-soft);
+  transition:color .3s;
+}
+.hero-email:hover{color:var(--terracotta);}
 .btn{
   display:inline-flex;align-items:center;gap:10px;
   padding:16px 30px;border-radius:100px;font-weight:700;font-size:14.5px;

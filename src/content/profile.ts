@@ -10,6 +10,7 @@ export const PROFILE: Profile = {
   displayName: "Glow",
   bio: '"💖 Healthy skin, luscious locks, happy vibes 💁‍♀️ | Transform your self-care routine with us 🌟" \nVegan | Organic | Natural\n📍 Coimbatore',
   profileUrl: "https://www.instagram.com/gettheglow_girl",
+  email: "gettheglowindia@gmail.com",
   profilePicture: "/assets/profile/avatar.jpg",
   city: "Coimbatore",
   followers: 1742,

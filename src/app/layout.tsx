@@ -44,6 +44,7 @@ const organizationJsonLd = {
       name: SITE_NAME,
       url: SITE_URL,
       logo: `${SITE_URL}/assets/profile/avatar.jpg`,
+      email: PROFILE.email,
       sameAs: [PROFILE.profileUrl],
     },
     {

@@ -52,6 +52,7 @@ export default function Footer() {
               {CONTENT.footer.instagramLabel}
             </a>
             <a href="#feed">{CONTENT.footer.latestPostsLabel}</a>
+            <a href={`mailto:${PROFILE.email}`}>{CONTENT.footer.emailLabel}</a>
           </div>
         </div>
         <div className="footer-bottom">
